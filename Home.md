@@ -9,7 +9,7 @@ NEW on SoS : Generate the lua examples files from the .md files!
 ------------------------------------------------------------
 
 1. cd /opt/zbstudio/myprograms/
-2. git clone git clone https://github.com/all-informatic/luagui.wiki.git
+2. git clone https://github.com/all-informatic/luagui.wiki.git
 3. mv luagui.wiki luagui-samples
 4. cd luagui-samples
 5. lua5.x Example.lua
