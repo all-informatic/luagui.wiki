@@ -5,7 +5,7 @@ Lua GUI is a library for creating GUI programs with Lua aimed at unexperienced p
 
 See the side bar to the right for examples and documentation.
 
-NEW on SoS : Generate the lua examples files from the .md /
+NEW on SoS : Generate the lua examples files from the .md files!
 ------------------------------------------------------------
 
 1. cd /opt/zbstudio/myprograms/
